@@ -1,5 +1,5 @@
 <?php
-require_once 'php/config.php';
+require_once '../includes/config.php';
 
 $message = '';
 
@@ -36,7 +36,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <title>Registrar Usuario</title>
-    <link rel="stylesheet" href="public/css/style.css">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
 <body>
     <div class="glass-container">

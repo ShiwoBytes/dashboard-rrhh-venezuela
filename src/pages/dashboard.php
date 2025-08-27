@@ -3,7 +3,7 @@ session_start();
 
 // Verificar si el usuario ha iniciado sesión, si no, redirigirlo a la página de login
 if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
-    header("location: index.php");
+    header("location: ../auth/login.php");
     exit;
 }
 ?>
@@ -13,7 +13,7 @@ if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
 <head>
     <meta charset="UTF-8">
     <title>Dashboard de RRHH</title>
-    <link rel="stylesheet" href="public/css/style.css">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
 <body>
     <div class="dashboard-container">
@@ -22,7 +22,7 @@ if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
             <a href="#">Inicio</a>
             <a href="#">Empleados</a>
             <a href="#">Reportes</a>
-            <a href="logout.php">Cerrar Sesión</a>
+            <a href="../auth/logout.php">Cerrar Sesión</a>
         </div>
         <div class="main-content">
             <header>
